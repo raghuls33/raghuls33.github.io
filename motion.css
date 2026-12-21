@@ -1,0 +1,65 @@
+/* Motion layer: loader, cursor, embers, split text, pinned project rail.
+   Everything here only switches on when html has class "m" (set in the head when motion is allowed). */
+#pre{display:none}
+html.m-pre #pre{display:block;position:fixed;inset:0;z-index:100;pointer-events:none}
+#pre .pa,#pre .pb{position:absolute;inset:0}
+#pre .pa{background:var(--red)}
+#pre .pb{background:#0a0a0b;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(20px,4vw,44px)}
+#pre .pn{font:400 clamp(28px,4vw,44px)/1 var(--disp);letter-spacing:.02em;overflow:hidden}
+#pre .pn span{display:inline-block}
+#pre .pc{align-self:flex-end;font:400 clamp(110px,22vw,300px)/.8 var(--disp);color:var(--red)}
+#pre .pl{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--red)}
+html.m-pre body{overflow:hidden}
+
+#prog{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--red);transform-origin:0 50%;transform:scaleX(0);z-index:60;pointer-events:none}
+
+#embers{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:44;mix-blend-mode:screen;opacity:.85}
+
+.cur,.cur-r{position:fixed;left:0;top:0;pointer-events:none;z-index:90;border-radius:50%;display:none}
+html.m.fine .cur,html.m.fine .cur-r{display:block}
+.cur{width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--red)}
+.cur-r{width:44px;height:44px;margin:-22px 0 0 -22px;border:1px solid rgba(255,255,255,.55);display:grid;place-items:center;font:700 11px/1 "Manrope",sans-serif;color:#120403;transition:width .35s,height .35s,margin .35s,background .35s,border-color .35s}
+html.m.fine .cur-r{display:grid}
+.cur-r.big{width:96px;height:96px;margin:-48px 0 0 -48px;background:var(--red);border-color:var(--red)}
+.cur-r.link{width:64px;height:64px;margin:-32px 0 0 -32px;border-color:var(--red)}
+html.m.fine,html.m.fine a,html.m.fine button{cursor:none}
+
+/* split text */
+.hero .big .ch{display:inline-block;background:linear-gradient(180deg,#f4f1ec 10%,rgba(244,241,236,.12) 92%);-webkit-background-clip:text;background-clip:text;color:transparent;will-change:transform}
+.sw{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .1em;margin:0 -.04em -.1em}
+.sw>span{display:inline-block;will-change:transform}
+
+/* hover preview on "What I do" */
+.prev{position:fixed;left:0;top:0;width:300px;aspect-ratio:4/3;margin:-150px 0 0 -150px;pointer-events:none;z-index:30;border-radius:16px;overflow:hidden;opacity:0;transform:scale(.4);box-shadow:0 40px 80px -20px rgba(0,0,0,.8);border:1px solid rgba(255,255,255,.12)}
+.prev img{width:100%;height:100%;object-fit:cover}
+.row{overflow:hidden}
+.row::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,59,47,.14),transparent 70%);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.row:hover::after{transform:scaleX(1)}
+
+/* pinned horizontal rail for projects on wide screens */
+#work.hz{height:100vh;padding:0;display:flex;align-items:center;overflow:hidden}
+#work.hz>.wrap{width:100%}
+#work.hz .head h2{font-size:clamp(44px,6vw,84px)}
+#work.hz .filt{margin:18px 0 18px}
+#work.hz .grid{display:flex;flex-wrap:nowrap;align-items:stretch;gap:20px;width:max-content;will-change:transform}
+#work.hz .card{width:min(400px,30vw);flex:none;max-height:62vh}
+#work.hz .card.big{width:min(820px,58vw);display:grid}
+#work.hz .card.hide{display:none}
+#work.hz .card p{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.rail{height:3px;background:#222226;border-radius:2px;margin-top:22px;overflow:hidden;display:none}
+#work.hz .rail{display:block}
+.rail i{display:block;height:100%;width:100%;background:var(--red);transform:scaleX(0);transform-origin:0 50%}
+
+/* timeline progress */
+#tl{position:relative}
+.tlp{position:absolute;left:0;top:0;width:2px;margin-left:-.5px;height:100%;background:var(--red);transform:scaleY(0);transform-origin:50% 0;box-shadow:0 0 14px var(--red)}
+
+/* spotlight in contact */
+#links .spot{position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--x,50%) var(--y,40%),rgba(255,59,47,.22),transparent 70%)}
+
+html.lenis,html.lenis body{height:auto}
+html.lenis{scroll-behavior:auto}
+@media (prefers-reduced-motion:reduce){#embers,.cur,.cur-r,#pre{display:none!important}}
+/* GSAP owns transforms here, so CSS must not transition them */
+html.m .so,html.m .btn,html.m .card,html.m nav ul a,html.m .logo{transition-property:border-color,background,color,box-shadow}
+html.m .rv{opacity:1;transform:none;transition:none}
