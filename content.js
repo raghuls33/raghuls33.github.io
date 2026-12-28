@@ -101,6 +101,24 @@ window.PORTFOLIO = {
   // Projects. tag is one of: fullstack, ai, web, xr
   projects: [
     {
+      name: "BERT vs DistilBERT",
+      tag: "ai",
+      status: "In progress",
+      year: "2026",
+      blurb: "A small experiment on public IMDb reviews: how much accuracy is lost when a language model is smaller, or reads less text? The notebook is ready, written with AI help. No results yet.",
+      stack: ["Python", "PyTorch", "BERT", "DistilBERT", "Google Colab"],
+      url: "https://github.com/raghuls33/bert-vs-distilbert",
+    },
+    {
+      name: "Transformers for travel recommendation",
+      tag: "ai",
+      status: "4 posters",
+      year: "2026",
+      blurb: "Final-year project, shown as four posters at Tech Star Summit 2026 (SIMATS). Topic: comparing BERT with RoBERTa, T5, GPT and LLaMA for travel recommendation. Prepared with AI help. Results not verified.",
+      stack: ["BERT", "RoBERTa", "T5", "GPT", "LLaMA"],
+      url: "https://github.com/raghuls33/travel-destination-recommendation-transformers",
+    },
+    {
       name: "Admit Compass",
       tag: "ai",
       status: "Live",
@@ -199,6 +217,7 @@ window.PORTFOLIO = {
     { when: "Nov 2026 – now", what: "Travel creator", where: "YouTube @kashontheroad and Instagram @raghul.s33", note: "Films and Reels from Spiti, Munnar, Varanasi and Ayodhya." },
     { when: "Jul 2024 – Aug 2025", what: "AR/VR Developer Intern", where: "Wizardlenz XR Studio (OPC) Private Limited", note: "Paid internship, 14 months. The completion letter from the director credits my curiosity and dedication." },
     { when: "2024 – 2026", what: "Founder", where: "Nayanam Simulation Tech Pvt Ltd", note: "Ran a simulation start-up for about two years with 7 shareholders and a board of 5 directors." },
+    { when: "2026", what: "4 posters", where: "Tech Star Summit 2026, SIMATS", note: "Final-year project on transformer models for travel recommendation. Prepared with AI help; results not verified." },
     { when: "2022 – 2026", what: "B.Tech, Artificial Intelligence and Data Science", where: "Saveetha University (SIMATS)", note: "CGPA 8.26, first class, no backlogs." },
   ],
 
