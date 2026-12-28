@@ -2,7 +2,7 @@
 
 Live at **https://raghuls33.github.io/**
 
-Videography, photography, editing, web development, full-stack apps, AI/ML and XR, with every app linked live.
+AI/ML research, full-stack and web apps, XR and travel films.
 
 ## Update it
 
@@ -20,6 +20,7 @@ Check: open the live site in a private window and confirm the change.
 | --- | --- |
 | `index.html` | Page layout and styles |
 | `content.js` | All content (edit this) |
+| `Raghul_Sairam_CV.pdf` | Public CV, without phone, address or date of birth |
 | `motion.js`, `motion.css` | Intro loader, scroll animations, cursor, pixel portrait (GSAP, ScrollTrigger, Lenis) |
 | `media/` | Portrait, screenshots, videos and posters |
 | `v1/` | The previous portfolio, kept at https://raghuls33.github.io/v1/ |

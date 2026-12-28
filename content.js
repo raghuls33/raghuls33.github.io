@@ -9,39 +9,44 @@
   A link written as "" is not shown, so empty links are safe.
 */
 window.PORTFOLIO = {
-  updated: "2026-12-21",
+  updated: "2026-12-28",
 
   owner: {
     name: "Raghul Sairam",
     city: "Chennai, India",
     photo: "media/raghul.webp",
-    lead: "I shoot and cut travel films, build full-stack and AI apps, and make VR training tools in Unity. Everything here is live, so you can open it and try it.",
+    lead: "I work on AI and language models, build full-stack apps, and make VR training tools in Unity. I also film my travels. Every project marked Live opens in one click.",
   },
 
   // Big numbers in the first screen
   stats: [
-    { n: "2+", l: "years building, filming and shipping" },
+    { n: "4", l: "research posters on transformer models" },
     { n: "7", l: "apps live on the web and VR" },
-    { n: "4", l: "research papers on transformers" },
+    { n: "2+", l: "years building, filming and shipping" },
     { n: "21,143", l: "km travelled solo in 2026, camera on" },
   ],
 
+  // cv is the PDF in this folder. Replace the file to update it. Keep phone, address and date of birth off this copy.
+  cv: "Raghul_Sairam_CV.pdf",
+
   links: {
-    instagram: { label: "@raghul.s33", url: "https://www.instagram.com/raghul.s33/" },
-    youtube: { label: "@kashontheroad", url: "https://www.youtube.com/@kashontheroad" },
-    linkedin: { label: "Raghul S", url: "https://www.linkedin.com/in/raghul-s-81b044256/" },
+    email: { label: "raghul14102004@gmail.com", url: "mailto:raghul14102004@gmail.com" },
+    cv: { label: "Two-page PDF", url: "Raghul_Sairam_CV.pdf" },
     github: { label: "raghuls33", url: "https://github.com/raghuls33" },
+    linkedin: { label: "Raghul S", url: "https://www.linkedin.com/in/raghul-s-81b044256/" },
+    youtube: { label: "@kashontheroad", url: "https://www.youtube.com/@kashontheroad" },
+    instagram: { label: "@raghul.s33", url: "https://www.instagram.com/raghul.s33/" },
   },
 
   // What I do. Each row lists the tools and the proof further down the page.
   skills: [
+    { name: "AI and ML", tools: ["Python", "Transformers", "TF-IDF", "Naive Bayes", "Logistic ensembles"], proof: "4 research posters on BERT, and Admit Compass" },
+    { name: "Full-stack apps", img: "media/solo-map-2026.jpg", tools: ["Next.js", "FastAPI", "Firebase", "Supabase", "Hugging Face"], proof: "Tripwise AI, front end plus Python API" },
+    { name: "Web development", img: "media/dv-path.jpg", tools: ["React 19", "TypeScript", "Vite", "Tailwind", "PWA"], proof: "DeutschVerse, NihongoVerse, IELTS Desk" },
+    { name: "XR and Unity", tools: ["Unity", "Unreal Engine", "Meta Quest", "Hand tracking", "OpenCV"], proof: "HoloCode on SideQuest" },
     { name: "Videography", img: "media/spiti-15000.jpg", tools: ["Phone cinematography", "Road trips", "Himalaya and South India"], proof: "4 trips filmed in 2026, Spiti to Ayodhya" },
     { name: "Photography", img: "media/kash-2026.jpg", tools: ["Travel", "Landscape", "Covers and thumbnails"], proof: "Reel covers and YouTube thumbnails for my travel channel" },
     { name: "Editing", img: "media/spiti-circuit.jpg", tools: ["Stabilisation", "Colour", "Voiceover films", "9:16 Reels"], proof: "Spiti Valley film, 2:03, on YouTube" },
-    { name: "Web development", img: "media/dv-path.jpg", tools: ["React 19", "TypeScript", "Vite", "Tailwind", "PWA"], proof: "DeutschVerse, NihongoVerse, IELTS Desk" },
-    { name: "Full-stack apps", img: "media/solo-map-2026.jpg", tools: ["Next.js", "FastAPI", "Firebase", "Supabase", "Hugging Face"], proof: "Tripwise AI, front end plus Python API" },
-    { name: "AI and ML", tools: ["Python", "Transformers", "TF-IDF", "Naive Bayes", "Logistic ensembles"], proof: "Admit Compass and 4 papers on BERT" },
-    { name: "XR and Unity", tools: ["Unity", "Unreal Engine", "Meta Quest", "Hand tracking", "OpenCV"], proof: "HoloCode on SideQuest" },
   ],
 
   // Films. The one with featured: true is the big player. video = file in media/, ig = the Instagram post.
@@ -96,20 +101,20 @@ window.PORTFOLIO = {
   // Projects. tag is one of: fullstack, ai, web, xr
   projects: [
     {
-      name: "Tripwise AI",
-      tag: "fullstack",
-      status: "Live",
+      name: "Transformers for travel recommendation",
+      tag: "ai",
+      status: "4 posters",
       year: "2026",
-      blurb: "An India-first trip planner. Give it dates, group size and budget, and it returns a day-by-day plan, an itemised budget, route, season and permit checks, and real stays from OpenStreetMap. Every number says whether it was checked live or estimated.",
-      stack: ["Next.js 15", "TypeScript", "FastAPI", "Pydantic", "Firebase Hosting", "Hugging Face Space"],
-      url: "https://tripwise-ai-app.web.app",
+      blurb: "Final-year research on 12,000+ traveller reviews. Four separate experiments, each comparing BERT with one other model: RoBERTa, T5, GPT or LLaMA. RoBERTa and T5 beat BERT; GPT and LLaMA did not. Shown as four posters at Tech Star Summit 2026.",
+      stack: ["Python", "BERT", "RoBERTa", "T5", "GPT", "LLaMA"],
+      url: "https://github.com/raghuls33/travel-destination-recommendation-transformers",
     },
     {
       name: "Admit Compass",
       tag: "ai",
       status: "Live",
       year: "2026",
-      blurb: "Predicts which German master's programmes a student can get into. It maps a syllabus to subject credits with a Naive Bayes classifier and TF-IDF, scores admit odds with an ensemble of 15 logistic regressions, and checks each university's rules across 1,787 programmes.",
+      blurb: "Estimates which German master's programmes a student can get into. It maps a syllabus to subject credits with a Naive Bayes classifier and TF-IDF, checks entry rules across 1,787 programmes, and scores the odds with 15 logistic regressions trained on simulated applicants.",
       stack: ["Naive Bayes", "TF-IDF", "Logistic ensemble", "Rule engine", "Supabase", "GitHub Pages"],
       url: "https://raghuls33.github.io/admit-compass/",
     },
@@ -122,6 +127,15 @@ window.PORTFOLIO = {
       stack: ["React 19", "TypeScript", "Vite", "FSRS", "PWA", "Firebase"],
       url: "https://deutschverse-app.web.app",
       shot: "media/dv-path.jpg",
+    },
+    {
+      name: "Tripwise AI",
+      tag: "fullstack",
+      status: "Live",
+      year: "2026",
+      blurb: "An India-first trip planner. Give it dates, group size and budget, and it returns a day-by-day plan, an itemised budget, route, season and permit checks, and real stays from OpenStreetMap. Every number says whether it was checked live or estimated.",
+      stack: ["Next.js 15", "TypeScript", "FastAPI", "Pydantic", "Firebase Hosting", "Hugging Face Space"],
+      url: "https://tripwise-ai-app.web.app",
     },
     {
       name: "NihongoVerse",
@@ -169,15 +183,6 @@ window.PORTFOLIO = {
       url: "",
     },
     {
-      name: "Transformers for travel recommendation",
-      tag: "ai",
-      status: "Published",
-      year: "2026",
-      blurb: "Final-year research comparing BERT with RoBERTa, T5, GPT and LLaMA at recommending travel destinations from reviews. Four papers and posters at Tech Star Summit 2026.",
-      stack: ["Python", "BERT", "RoBERTa", "T5", "GPT", "LLaMA"],
-      url: "https://github.com/raghuls33/travel-destination-recommendation-transformers",
-    },
-    {
       name: "PrepPerfect",
       tag: "ai",
       status: "Prototype",
@@ -199,11 +204,11 @@ window.PORTFOLIO = {
 
   // Experience, newest first
   timeline: [
+    { when: "Sep 2025 – now", what: "AI/ML and VR Developer Intern", where: "Saveetha School of Engineering, Chennai", note: "Builds AI and VR tools, teaches final-year students and guides their final-year projects." },
     { when: "Nov 2026 – now", what: "Travel creator", where: "YouTube @kashontheroad and Instagram @raghul.s33", note: "Films and Reels from Spiti, Munnar, Varanasi and Ayodhya." },
-    { when: "Sep 2025 – now", what: "AR/VR Developer", where: "Saveetha School of Engineering, Chennai", note: "Builds VR training tools, teaches final-year students and guides their final-year projects." },
     { when: "Jul 2024 – Aug 2025", what: "AR/VR Developer Intern", where: "Wizardlenz XR Studio (OPC) Private Limited", note: "Paid internship, 14 months. The completion letter from the director credits my curiosity and dedication." },
     { when: "2024 – 2026", what: "Founder", where: "Nayanam Simulation Tech Pvt Ltd", note: "Ran a simulation start-up for about two years with 7 shareholders and a board of 5 directors." },
-    { when: "2026", what: "4 research papers", where: "Tech Star Summit 2026, SIMATS", note: "BERT against RoBERTa, T5, GPT and LLaMA for travel recommendation." },
+    { when: "2026", what: "4 research posters", where: "Tech Star Summit 2026, SIMATS", note: "BERT against RoBERTa, T5, GPT and LLaMA for travel recommendation." },
     { when: "2022 – 2026", what: "B.Tech, Artificial Intelligence and Data Science", where: "Saveetha University (SIMATS)", note: "CGPA 8.26, first class, no backlogs." },
   ],
 
