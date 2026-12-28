@@ -20,7 +20,7 @@ window.PORTFOLIO = {
 
   // Big numbers in the first screen
   stats: [
-    { n: "4", l: "research posters on transformer models" },
+    { n: "1,787", l: "German master's programmes covered by Admit Compass" },
     { n: "7", l: "apps live on the web and VR" },
     { n: "2+", l: "years building, filming and shipping" },
     { n: "21,143", l: "km travelled solo in 2026, camera on" },
@@ -40,7 +40,7 @@ window.PORTFOLIO = {
 
   // What I do. Each row lists the tools and the proof further down the page.
   skills: [
-    { name: "AI and ML", tools: ["Python", "Transformers", "TF-IDF", "Naive Bayes", "Logistic ensembles"], proof: "4 research posters on BERT, and Admit Compass" },
+    { name: "AI and ML", tools: ["Python", "TF-IDF", "Naive Bayes", "Logistic ensembles"], proof: "Admit Compass" },
     { name: "Full-stack apps", img: "media/solo-map-2026.jpg", tools: ["Next.js", "FastAPI", "Firebase", "Supabase", "Hugging Face"], proof: "Tripwise AI, front end plus Python API" },
     { name: "Web development", img: "media/dv-path.jpg", tools: ["React 19", "TypeScript", "Vite", "Tailwind", "PWA"], proof: "DeutschVerse, NihongoVerse, IELTS Desk" },
     { name: "XR and Unity", tools: ["Unity", "Unreal Engine", "Meta Quest", "Hand tracking", "OpenCV"], proof: "HoloCode on SideQuest" },
@@ -100,15 +100,6 @@ window.PORTFOLIO = {
 
   // Projects. tag is one of: fullstack, ai, web, xr
   projects: [
-    {
-      name: "Transformers for travel recommendation",
-      tag: "ai",
-      status: "4 posters",
-      year: "2026",
-      blurb: "Final-year research on 12,000+ traveller reviews. Four separate experiments, each comparing BERT with one other model: RoBERTa, T5, GPT or LLaMA. RoBERTa and T5 beat BERT; GPT and LLaMA did not. Shown as four posters at Tech Star Summit 2026.",
-      stack: ["Python", "BERT", "RoBERTa", "T5", "GPT", "LLaMA"],
-      url: "https://github.com/raghuls33/travel-destination-recommendation-transformers",
-    },
     {
       name: "Admit Compass",
       tag: "ai",
@@ -208,7 +199,6 @@ window.PORTFOLIO = {
     { when: "Nov 2026 – now", what: "Travel creator", where: "YouTube @kashontheroad and Instagram @raghul.s33", note: "Films and Reels from Spiti, Munnar, Varanasi and Ayodhya." },
     { when: "Jul 2024 – Aug 2025", what: "AR/VR Developer Intern", where: "Wizardlenz XR Studio (OPC) Private Limited", note: "Paid internship, 14 months. The completion letter from the director credits my curiosity and dedication." },
     { when: "2024 – 2026", what: "Founder", where: "Nayanam Simulation Tech Pvt Ltd", note: "Ran a simulation start-up for about two years with 7 shareholders and a board of 5 directors." },
-    { when: "2026", what: "4 research posters", where: "Tech Star Summit 2026, SIMATS", note: "BERT against RoBERTa, T5, GPT and LLaMA for travel recommendation." },
     { when: "2022 – 2026", what: "B.Tech, Artificial Intelligence and Data Science", where: "Saveetha University (SIMATS)", note: "CGPA 8.26, first class, no backlogs." },
   ],
 
