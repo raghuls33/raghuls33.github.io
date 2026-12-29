@@ -9,7 +9,7 @@
   A link written as "" is not shown, so empty links are safe.
 */
 window.PORTFOLIO = {
-  updated: "2026-12-28",
+  updated: "2026-12-29",
 
   owner: {
     name: "Raghul Sairam",
@@ -21,7 +21,7 @@ window.PORTFOLIO = {
   // Big numbers in the first screen
   stats: [
     { n: "1,787", l: "German master's programmes covered by Admit Compass" },
-    { n: "7", l: "apps live on the web and VR" },
+    { n: "8", l: "apps live on the web and VR" },
     { n: "2+", l: "years building, filming and shipping" },
     { n: "21,143", l: "km travelled solo in 2026, camera on" },
   ],
@@ -126,6 +126,15 @@ window.PORTFOLIO = {
       blurb: "Estimates which German master's programmes a student can get into. It maps a syllabus to subject credits with a Naive Bayes classifier and TF-IDF, checks entry rules across 1,787 programmes, and scores the odds with 15 logistic regressions trained on simulated applicants.",
       stack: ["Naive Bayes", "TF-IDF", "Logistic ensemble", "Rule engine", "Supabase", "GitHub Pages"],
       url: "https://raghuls33.github.io/admit-compass/",
+    },
+    {
+      name: "Hindu Sacred Atlas",
+      tag: "fullstack",
+      status: "Live",
+      year: "2026",
+      blurb: "An encyclopaedia of Hindu temples and sacred sites in English and Tamil. It lists over 1.1 lakh places, each with its source, on a 3D globe and a map, with a 3D temple scene you can walk through. Entries that match an official page are marked as checked: 1,473 so far.",
+      stack: ["Next.js", "three.js", "OpenStreetMap", "Wikidata"],
+      url: "https://hindusacredatlas.in",
     },
     {
       name: "DeutschVerse",
